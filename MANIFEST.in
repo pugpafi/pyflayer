@@ -1,0 +1,6 @@
+include CONTRIBUTING.md
+include CONVENTIONS.md
+include SECURITY.md
+include documentation.md
+include examples.md
+recursive-include examples *.py

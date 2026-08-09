@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyflayer"
+version = "0.1.0"
+description = "Create Minecraft bots in Python — a native Python port of mineflayer (Java Edition) plus a native Bedrock Edition client"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.14"
+authors = [{ name = "pyflayer contributors" }]
+keywords = ["minecraft", "bot", "mineflayer", "bedrock", "protocol", "asyncio"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Games/Entertainment",
+    "Topic :: Software Development :: Libraries",
+    "Framework :: AsyncIO",
+]
+dependencies = [
+    "minecraft-data>=3.20.0",
+    "cryptography>=42.0",
+    "requests>=2.28",
+]
+
+[project.optional-dependencies]
+dev = [
+    "build>=1.2",
+    "pytest>=8.0",
+    "ruff>=0.16.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/pyflayer/pyflayer"
+Documentation = "https://github.com/pyflayer/pyflayer/blob/main/documentation.md"
+"Bug Tracker" = "https://github.com/pyflayer/pyflayer/issues"
+Source = "https://github.com/pyflayer/pyflayer"
+
+[tool.setuptools.packages.find]
+include = ["pyflayer*"]
+
+[tool.setuptools.package-data]
+pyflayer = ["_vendor/**/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E4", "E9", "F", "I", "B023"]

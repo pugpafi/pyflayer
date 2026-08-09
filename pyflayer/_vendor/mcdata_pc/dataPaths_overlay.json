@@ -1,0 +1,16 @@
+{
+  "pc": {
+    "1.21.11": {
+      "protocol": "pc/1.21.11",
+      "version": "pc/1.21.11",
+      "items": "pc/1.21.11",
+      "blocks": "pc/1.21.11",
+      "biomes": "pc/1.21.11",
+      "entities": "pc/1.21.11",
+      "effects": "pc/1.21.11",
+      "attributes": "pc/1.21.11",
+      "blockCollisionShapes": "pc/1.21.11",
+      "language": "pc/1.19.2"
+    }
+  }
+}

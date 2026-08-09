@@ -1,0 +1,9 @@
+{
+  "bedrock": {
+    "1.26.30": {
+      "protocol": "bedrock/1.26.30",
+      "version": "bedrock/1.26.30",
+      "steve": "bedrock/1.21.70"
+    }
+  }
+}
